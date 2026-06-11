@@ -32,6 +32,16 @@ I started with the simplest approach — a standard 4×4 multiplier — then wor
 | **Accumulators** | Systolic & Tiling — running sum circuits for partial products |
 
 ---
+## 📸 Circuit Screenshots
+
+### Standard 4×4 Matrix Multiplication Circuit
+![Standard Circuit](assets/standard-circuit.png)
+
+### Generalized Tiling Circuit
+![Tiling Circuit](assets/tiling-circuit.png)
+
+### Generalized Systolic Array TPU
+![Systolic TPU](assets/systolic-tpu-circuit.png)
 
 ## 🛠️ Tools
 
